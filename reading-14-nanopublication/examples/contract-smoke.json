@@ -1,0 +1,51 @@
+{
+  "synthetic_not_formal": true,
+  "case": {
+    "case_id": "synthetic-anchor",
+    "output_contract": {
+      "status": "string",
+      "nanopublications": "array"
+    }
+  },
+  "result": {
+    "case_id": "synthetic-anchor",
+    "status": "success",
+    "nanopublications": [
+      {
+        "id": "SYN-01",
+        "assertion": {
+          "statement": "The first batch contained 96 samples."
+        },
+        "provenance": {
+          "evidence_quote": "The first batch contained 96 samples.",
+          "location": {
+            "filename": "synthetic.txt",
+            "page": 1
+          }
+        }
+      }
+    ]
+  },
+  "pages": {
+    "synthetic.txt": {
+      "1": [
+        "The first batch contained\n96 samples.",
+        "The first batch contained 96 samples."
+      ]
+    }
+  },
+  "anchors": [
+    {
+      "id": "SYN-01",
+      "source_id": "synthetic.txt",
+      "pdf_page": 1,
+      "quote": "The first batch contained 96 samples."
+    }
+  ],
+  "expected": {
+    "contract": "passed",
+    "scope_findings": 0,
+    "text_location": "located"
+  },
+  "source_text": "The first batch contained 96 samples.\n"
+}

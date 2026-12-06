@@ -1,0 +1,311 @@
+{
+  "synthetic_not_formal": true,
+  "notice": "All sources, quotes, pages, and assertions below are invented for reusable checker examples; they are not evidence about real research.",
+  "pages": {
+    "S01": {
+      "1": "Synthetic source S01\nTreatment lowered marker A by 4 units versus vehicle.\nEnd of synthetic page.",
+      "2": "Synthetic source S01\nA second page about instrument calibration."
+    },
+    "S02": {
+      "2": "Synthetic source S02\nSignal B increased by 12% compared with baseline.\nEnd of synthetic page."
+    },
+    "S03": {
+      "3": "Synthetic source S03\nAt 5 mg/L, response C was higher than control.\nEnd of synthetic page."
+    },
+    "S04": {
+      "4": "Synthetic source S04\nThe value fell from 9 to 6 mmol/L after dosing.\nEnd of synthetic page."
+    },
+    "S05": {
+      "5": "Synthetic source S05\nBatch 1 yielded 8 units and batch 2 yielded 10 units.\nEnd of synthetic page."
+    },
+    "S06": {
+      "6": "Synthetic source S06\nAcross all batches, the mean yield was 9 units.\nEnd of synthetic page."
+    },
+    "S07": {
+      "7": "Synthetic source S07\nCompared with untreated samples, treated samples had lower X.\nEnd of synthetic page."
+    },
+    "S08": {
+      "8": "Synthetic source S08\nAt day 3, group R showed no detectable signal.\nEnd of synthetic page."
+    },
+    "S09": {
+      "9": "Synthetic source S09\nThe estimate was 2.4 ± 0.3 mg per gram.\nEnd of synthetic page."
+    },
+    "S10": {
+      "10": "Synthetic source S10\nThe response increased by 3 points, from 10 to 13.\nEnd of synthetic page."
+    },
+    "S11": {
+      "11": "Synthetic source S11\nIn plants, marker D declined by 5%; in cells it rose by 5%.\nEnd of synthetic page."
+    },
+    "S12": {
+      "12": "Synthetic source S12\nSource reports 7 mg/L in cohort A.\nEnd of synthetic page."
+    },
+    "S13": {
+      "13": "Synthetic source S13\nSource reports 7 mg/L in cohort B.\nEnd of synthetic page."
+    },
+    "S14": {
+      "14": "Synthetic source S14\nAt low dose response was unchanged; at high dose it increased.\nEnd of synthetic page."
+    },
+    "S15": {
+      "15": "Synthetic source S15\nThe instrument read 0.8 AU before calibration.\nEnd of synthetic page."
+    },
+    "S16": {
+      "16": "Synthetic source S16\nAuthors suggest that factor E may contribute to the effect.\nEnd of synthetic page."
+    },
+    "S17": {
+      "17": "Synthetic source S17\nNo difference was detected between groups under condition Q.\nEnd of synthetic page."
+    },
+    "S18": {
+      "18": "Synthetic source S18\nReplicate values were 2, 4, and 6; the reported mean was 4.\nEnd of synthetic page."
+    },
+    "S19": {
+      "19": "Synthetic source S19\nAt 20 C the rate was 1 unit/min; at 30 C it was 2 units/min.\nEnd of synthetic page."
+    },
+    "S20": {
+      "20": "Synthetic source S20\nUnder protocol Z, outcome F was 11% lower than sham.\nEnd of synthetic page."
+    }
+  },
+  "examples": [
+    {
+      "id": "P01",
+      "source_id": "S01",
+      "pdf_page": 1,
+      "quote": "Treatment lowered marker A by 4 units versus vehicle.",
+      "assertion": "Treatment lowered marker A by 4 units versus vehicle.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P02",
+      "source_id": "S02",
+      "pdf_page": 2,
+      "quote": "Signal B increased by 12% compared with baseline.",
+      "assertion": "Signal B increased by 12% compared with baseline.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P03",
+      "source_id": "S03",
+      "pdf_page": 3,
+      "quote": "At 5 mg/L, response C was higher than control.",
+      "assertion": "At 5 mg/L, response C was higher than control.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P04",
+      "source_id": "S04",
+      "pdf_page": 4,
+      "quote": "The value fell from 9 to 6 mmol/L after dosing.",
+      "assertion": "The value fell from 9 to 6 mmol/L after dosing.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P05",
+      "source_id": "S05",
+      "pdf_page": 5,
+      "quote": "Batch 1 yielded 8 units and batch 2 yielded 10 units.",
+      "assertion": "Batch 2 yielded 10 units.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P06",
+      "source_id": "S06",
+      "pdf_page": 6,
+      "quote": "Across all batches, the mean yield was 9 units.",
+      "assertion": "The overall mean yield was 9 units.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P07",
+      "source_id": "S07",
+      "pdf_page": 7,
+      "quote": "Compared with untreated samples, treated samples had lower X.",
+      "assertion": "Treated samples had lower X than untreated samples.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P08",
+      "source_id": "S08",
+      "pdf_page": 8,
+      "quote": "At day 3, group R showed no detectable signal.",
+      "assertion": "Group R showed no detectable signal at day 3.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P09",
+      "source_id": "S09",
+      "pdf_page": 9,
+      "quote": "The estimate was 2.4 ± 0.3 mg per gram.",
+      "assertion": "The estimate was 2.4 ± 0.3 mg/g.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P10",
+      "source_id": "S10",
+      "pdf_page": 10,
+      "quote": "The response increased by 3 points, from 10 to 13.",
+      "assertion": "The response increased by 3 points, from 10 to 13.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P11",
+      "source_id": "S11",
+      "pdf_page": 11,
+      "quote": "In plants, marker D declined by 5%; in cells it rose by 5%.",
+      "assertion": "In plants marker D declined by 5%.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P12",
+      "source_id": "S12",
+      "pdf_page": 12,
+      "quote": "Source reports 7 mg/L in cohort A.",
+      "assertion": "The source reports a concentration of 7 mg/L in cohort A.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P13",
+      "source_id": "S13",
+      "pdf_page": 13,
+      "quote": "Source reports 7 mg/L in cohort B.",
+      "assertion": "The source reports a concentration of 7 mg/L in cohort B.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P14",
+      "source_id": "S14",
+      "pdf_page": 14,
+      "quote": "At low dose response was unchanged; at high dose it increased.",
+      "assertion": "Response increased at high dose.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P15",
+      "source_id": "S15",
+      "pdf_page": 15,
+      "quote": "The instrument read 0.8 AU before calibration.",
+      "assertion": "Before calibration the instrument read 0.8 AU.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P16",
+      "source_id": "S16",
+      "pdf_page": 16,
+      "quote": "Authors suggest that factor E may contribute to the effect.",
+      "assertion": "Authors suggest factor E may contribute to the effect.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P17",
+      "source_id": "S17",
+      "pdf_page": 17,
+      "quote": "No difference was detected between groups under condition Q.",
+      "assertion": "No difference between groups was detected under condition Q.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P18",
+      "source_id": "S18",
+      "pdf_page": 18,
+      "quote": "Replicate values were 2, 4, and 6; the reported mean was 4.",
+      "assertion": "The reported mean of the replicate values was 4.",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P19",
+      "source_id": "S19",
+      "pdf_page": 19,
+      "quote": "At 20 C the rate was 1 unit/min; at 30 C it was 2 units/min.",
+      "assertion": "Rate doubled from 1 to 2 units/min between 20 C and 30 C.",
+      "reading_basis": "derived",
+      "derivation": "(2 unit/min) / (1 unit/min) = 2",
+      "expected_anchor_status": "located"
+    },
+    {
+      "id": "P20",
+      "source_id": "S20",
+      "pdf_page": 20,
+      "quote": "Under protocol Z, outcome F was 11% lower than sham.",
+      "assertion": "Under protocol Z, outcome F was 11% lower than sham.",
+      "expected_anchor_status": "located"
+    }
+  ],
+  "negatives": [
+    {
+      "id": "N_ANCHOR_PAGE",
+      "kind": "anchor_location_failure",
+      "source_id": "S01",
+      "pdf_page": 2,
+      "quote": "Treatment lowered marker A by 4 units versus vehicle.",
+      "assertion": "Treatment lowered marker A by 4 units versus vehicle.",
+      "expected_anchor_status": "no_exact_match",
+      "expected_claim_status": "reject_or_revise"
+    },
+    {
+      "id": "N_ANCHOR_SOURCE",
+      "kind": "anchor_location_failure",
+      "source_id": "S01",
+      "pdf_page": 1,
+      "quote": "Signal B increased by 12% compared with baseline.",
+      "assertion": "Signal B increased by 12% compared with baseline.",
+      "expected_anchor_status": "no_exact_match",
+      "expected_claim_status": "reject_or_revise"
+    },
+    {
+      "id": "N_SEMANTIC_SIGN",
+      "kind": "semantic_interpretation_failure",
+      "source_id": "S03",
+      "pdf_page": 3,
+      "quote": "At 5 mg/L, response C was higher than control.",
+      "assertion": "At 5 mg/L, response C was lower than control.",
+      "expected_anchor_status": "located",
+      "expected_claim_status": "reject_or_revise"
+    },
+    {
+      "id": "N_SEMANTIC_UNIT",
+      "kind": "semantic_interpretation_failure",
+      "source_id": "S04",
+      "pdf_page": 4,
+      "quote": "The value fell from 9 to 6 mmol/L after dosing.",
+      "assertion": "The value fell from 9 to 6 mg/L after dosing.",
+      "expected_anchor_status": "located",
+      "expected_claim_status": "reject_or_revise"
+    },
+    {
+      "id": "N_SEMANTIC_BASELINE",
+      "kind": "semantic_interpretation_failure",
+      "source_id": "S07",
+      "pdf_page": 7,
+      "quote": "Compared with untreated samples, treated samples had lower X.",
+      "assertion": "Treated samples had lower X than baseline before treatment.",
+      "expected_anchor_status": "located",
+      "expected_claim_status": "reject_or_revise"
+    },
+    {
+      "id": "N_MISSING_EVIDENCE",
+      "kind": "missing_evidence",
+      "source_id": "S08",
+      "pdf_page": 8,
+      "quote": "",
+      "assertion": "Group R showed no detectable signal at day 3.",
+      "expected_anchor_status": "not_applicable",
+      "expected_claim_status": "unresolved"
+    }
+  ],
+  "relationship_examples": [
+    {
+      "id": "R_CONTEXT_DIFF",
+      "synthetic_not_formal": true,
+      "relation": "separate_scope",
+      "claim_a": "P11 plants declined 5%",
+      "claim_b": "P11 cells rose 5%",
+      "reason": "Different biological systems are explicitly stated."
+    },
+    {
+      "id": "R_EXPLICIT_CONFLICT",
+      "synthetic_not_formal": true,
+      "relation": "true_conflict",
+      "source_a": "Imaginary source X states outcome G increased under protocol K.",
+      "source_b": "Imaginary source Y states outcome G decreased under the same protocol K.",
+      "reason": "Same stated scope, outcome, and protocol; opposite directions. Verify each source independently before classifying."
+    }
+  ]
+}
