@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AcademicLanguageEditorResult",
+  "type": "object",
+  "required": ["case_id", "status", "edited_text", "change_log", "invariants_verified", "flags_for_author"],
+  "properties": {
+    "case_id": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["completed", "partial", "blocked"]
+    },
+    "venue_or_register": { "type": "string" },
+    "language_variant": {
+      "type": "string",
+      "enum": ["en-US", "en-GB", "zh-CN", "other"]
+    },
+    "edited_text": { "type": "string" },
+    "glossary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["term", "standardized_form"],
+        "properties": {
+          "term": { "type": "string" },
+          "standardized_form": { "type": "string" },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "change_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["edit_id", "location", "original", "revised", "edit_type", "rationale"],
+        "properties": {
+          "edit_id": { "type": "string" },
+          "location": { "type": "string" },
+          "original": { "type": "string" },
+          "revised": { "type": "string" },
+          "edit_type": {
+            "type": "string",
+            "enum": [
+              "grammar",
+              "syntax",
+              "lexicon",
+              "conciseness",
+              "terminology",
+              "punctuation_mechanics",
+              "register_and_hedging"
+            ]
+          },
+          "rationale": { "type": "string" }
+        }
+      }
+    },
+    "invariants_verified": {
+      "type": "object",
+      "required": ["numbers_preserved", "citations_preserved", "figure_table_refs_preserved"],
+      "properties": {
+        "numbers_preserved": { "type": "boolean" },
+        "citations_preserved": { "type": "boolean" },
+        "figure_table_refs_preserved": { "type": "boolean" },
+        "edit_ratio": { "type": "number" },
+        "mismatches": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "flags_for_author": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["location", "issue_type", "note"],
+        "properties": {
+          "location": { "type": "string" },
+          "issue_type": {
+            "type": "string",
+            "enum": [
+              "ambiguous_meaning",
+              "missing_context",
+              "conflicting_data",
+              "statistical_claim_check",
+              "requires_author_confirmation"
+            ]
+          },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

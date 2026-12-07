@@ -1,0 +1,7 @@
+{
+  "case_id": "chem-benchmark-01",
+  "venue": "Journal of the American Chemical Society (JACS)",
+  "edit_level": "standard_editing",
+  "original_text": "Under N2 protection, Pd(OAc)2 (5 mol%) and ligand L1 (10 mol%) was added into dry THF (10mL) at 25°C. Because the steric hindrance is large, so the reaction only get 42 % yield in Scheme 1 (Smith et al., 2021) [1]. DFT calculation maybe suggest a concerted pathway, which clearly prove the mechanism.",
+  "reference_edited_text": "Under an N2 atmosphere, Pd(OAc)2 (5 mol%) and ligand L1 (10 mol%) were added to dry THF (10 mL) at 25 °C. Owing to the large steric hindrance, the reaction afforded only a 42% yield, as shown in Scheme 1 (Smith et al., 2021) [1]. DFT calculations suggest a concerted pathway, which supports the proposed mechanism."
+}

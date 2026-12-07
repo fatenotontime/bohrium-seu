@@ -1,0 +1,23 @@
+[
+  {
+    "case_id": "chem-synth-01",
+    "venue": "Journal of Organic Chemistry (JOC)",
+    "focus": "terminology_consistency_and_register",
+    "original_text": "Under N2 protection, Pd(OAc)2 (5 mol%) and L1 (1.2 eq.) were stirred in THF (10mL) at room temperature for 2 hours. Then 1.5 equiv of aryl bromide was added and the mixture was reacted for 12 h at r.t. Because steric hindrance is large, so we get a low yield (42 %) in Scheme 1 [1].",
+    "reference_edited_text": "Under an N2 atmosphere, Pd(OAc)2 (5 mol%) and L1 (1.2 equiv) were stirred in THF (10 mL) at room temperature (rt) for 2 h. Subsequently, aryl bromide (1.5 equiv) was added, and the mixture was stirred for 12 h at rt. Owing to the pronounced steric hindrance, the reaction afforded a low yield (42%), as shown in Scheme 1 [1]."
+  },
+  {
+    "case_id": "chem-dft-02",
+    "venue": "ACS Catalysis",
+    "focus": "register_and_hedging",
+    "original_text": "DFT calculations obviously show that the reaction is catalyzed by Fe(III) via a concerted pathway, whereas another step is catalysed by ligand assistance [2]. It is worth noting that the barrier is 18.4 kcal/mol, which clearly prove the mechanism isn't stepwise (Wang et al., 2022).",
+    "reference_edited_text": "DFT calculations indicate that the reaction is catalyzed by Fe(III) via a concerted pathway, whereas the subsequent step is catalyzed with ligand assistance [2]. The calculated activation barrier is 18.4 kcal/mol, which supports a concerted rather than stepwise mechanism (Wang et al., 2022)."
+  },
+  {
+    "case_id": "chem-mat-03",
+    "venue": "Chemistry of Materials",
+    "focus": "us_uk_spelling_and_unit_consistency",
+    "original_text": "The catalyst was characterized by XRD, and its surface morphology was characterised by SEM in Fig. 2. In order to get a lot of active sites, we annealed the sample for 30 minutes at 500 °C, followed by cooling for 10 min. The color changed from blue to dark grey, and the vapour pressure stayed at 1.2 bar.",
+    "reference_edited_text": "The catalyst was characterized by XRD, and its surface morphology was characterized by SEM, as shown in Fig. 2. To generate abundant active sites, the sample was annealed for 30 min at 500 °C, followed by cooling for 10 min. The color changed from blue to dark gray, and the vapor pressure remained at 1.2 bar."
+  }
+]
