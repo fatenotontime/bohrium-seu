@@ -5,3 +5,4 @@
 | 赛题 | 作品 |
 | --- | --- |
 | 阅读 14 · Nanopublication | [nanopub-evidence-audit](reading-14-nanopublication/SKILL.md) |
+| 写作 04 · 参考文献与引用管理 | [citation-reconcile](writing-04-citation-reconcile/SKILL.md) |
