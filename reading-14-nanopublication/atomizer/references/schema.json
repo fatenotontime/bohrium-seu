@@ -1,0 +1,95 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NanopubClaimAtomizerResult",
+  "type": "object",
+  "required": ["case_id", "status", "source_documents", "nanopublications"],
+  "properties": {
+    "case_id": {"type": "string"},
+    "status": {
+      "type": "string",
+      "enum": ["success", "partial_success", "unverifiable", "failed"]
+    },
+    "source_documents": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["filename", "title", "doi"],
+        "properties": {
+          "filename": {"type": "string"},
+          "title": {"type": "string"},
+          "doi": {"type": "string"}
+        }
+      }
+    },
+    "nanopublications": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "coverage_tag", "assertion", "provenance", "pubinfo", "uncertainty"],
+        "properties": {
+          "id": {"type": "string"},
+          "coverage_tag": {
+            "type": "string",
+            "enum": ["finding", "method", "boundary"]
+          },
+          "assertion": {
+            "type": "object",
+            "required": ["subject", "relation", "object", "statement"],
+            "properties": {
+              "subject": {"type": "string"},
+              "relation": {"type": "string"},
+              "object": {"type": "string"},
+              "statement": {"type": "string"},
+              "conditions": {"type": "array", "items": {"type": "string"}},
+              "numeric_value": {"type": ["number", "string", "null"]},
+              "unit": {"type": ["string", "null"]}
+            }
+          },
+          "provenance": {
+            "type": "object",
+            "required": ["evidence_quote", "evidence_type", "location"],
+            "properties": {
+              "evidence_quote": {"type": "string"},
+              "evidence_type": {
+                "type": "string",
+                "enum": ["direct", "indirect", "table", "figure", "formula", "unreported"]
+              },
+              "location": {
+                "type": "object",
+                "required": ["filename", "page"],
+                "properties": {
+                  "filename": {"type": "string"},
+                  "page": {"type": ["integer", "string"]},
+                  "section": {"type": "string"},
+                  "anchor": {"type": "string"}
+                }
+              }
+            }
+          },
+          "pubinfo": {
+            "type": "object",
+            "required": ["doi", "authors", "year"],
+            "properties": {
+              "doi": {"type": "string"},
+              "authors": {"type": "array", "items": {"type": "string"}},
+              "year": {"type": ["integer", "string"]}
+            }
+          },
+          "uncertainty": {
+            "type": "object",
+            "required": ["status", "confidence_basis"],
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": ["verified", "ocr_degraded", "figure_qualitative_only", "unreported", "conflicting"]
+              },
+              "confidence_basis": {"type": "string"}
+            }
+          }
+        }
+      }
+    }
+  }
+}
