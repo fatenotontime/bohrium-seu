@@ -1,0 +1,20 @@
+{
+  "schema": "r10-check/local-v0.1",
+  "generated_at": "2026-12-10T15:56:40.334821+00:00",
+  "status": "success",
+  "reason": "blocks indexed, notes grounded, deterministic check passed",
+  "index_status": "pass",
+  "notes_ok": true,
+  "passed": true,
+  "validation_stats": {
+    "locators": 11,
+    "exact": 11,
+    "overlap": 0,
+    "unmatched": 0,
+    "bad_source": 0,
+    "bad_page": 0,
+    "covered": 11,
+    "coverage": 1.0,
+    "matched_blocks": 5
+  }
+}

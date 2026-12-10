@@ -1,0 +1,110 @@
+{
+  "schema": "r10-blocks/local-v0.1",
+  "generated_at": "2026-12-10T15:52:45.179744+00:00",
+  "input_dir": "examples\\synthetic-case\\input",
+  "documents": {
+    "P1": {
+      "source_id": "P1",
+      "filename": "material.txt",
+      "path": "examples\\synthetic-case\\input\\material.txt",
+      "kind": "text",
+      "pdf_backend": "file",
+      "page_count": 1,
+      "block_count": 8,
+      "sha256": "11b0e82b585683237a2b2cf5294bde6b89074a380c3c4c127bffb9daf16e0c20",
+      "status": "ok",
+      "extract_errors": []
+    }
+  },
+  "blocks": [
+    {
+      "source_id": "P1",
+      "block_id": "p0001-b001",
+      "page": 1,
+      "block_index_on_page": 1,
+      "raw_text": "Synthetic Paper: A Toy Example for Pipeline Testing\nAuthor: Test Fixture. Journal of Smoke Tests, 2026.",
+      "normalized_text": "Synthetic Paper: A Toy Example for Pipeline Testing Author: Test Fixture. Journal of Smoke Tests, 2026.",
+      "raw_sha256": "75bcd40d743136bd95b5748fbb7c819f1ff411a757d2a8c4ab6a5832d7a17ece",
+      "normalized_sha256": "1368da1f6be4349c3b92b121c72b3db0cc481ea5ab6ed56cd972bc22358ebe12"
+    },
+    {
+      "source_id": "P1",
+      "block_id": "p0001-b002",
+      "page": 1,
+      "block_index_on_page": 2,
+      "raw_text": "Abstract\nWe tested whether a toy catalyst increases reaction yield. The catalyst raised\nyield from 40% to 55% at 300 K.",
+      "normalized_text": "Abstract We tested whether a toy catalyst increases reaction yield. The catalyst raised yield from 40% to 55% at 300 K.",
+      "raw_sha256": "f296a281df79b53e1f41e20a192e279a99f87c64396d9a11db0c9d3d924e338c",
+      "normalized_sha256": "9c305a3a8809a9dffb2e3f85b5b354ee978c77baa0246c41727807121abdfbfa"
+    },
+    {
+      "source_id": "P1",
+      "block_id": "p0001-b003",
+      "page": 1,
+      "block_index_on_page": 3,
+      "raw_text": "1 Introduction\nCatalysts are widely used. The open question is whether the toy catalyst changes\nyield under ambient conditions.",
+      "normalized_text": "1 Introduction Catalysts are widely used. The open question is whether the toy catalyst changes yield under ambient conditions.",
+      "raw_sha256": "c79796588a53d91f8915818f7d21016c0f56cf0de049159ca46c0d128777dcd7",
+      "normalized_sha256": "cecb1ae52ea288461394d6c64f7406d2fbc588ce085196dcccdd53008ff349f2"
+    },
+    {
+      "source_id": "P1",
+      "block_id": "p0001-b004",
+      "page": 1,
+      "block_index_on_page": 4,
+      "raw_text": "2 Methods\nAll reactions used 1 mmol substrate in 5 mL solvent at 300 K for 2 hours. Yield\nwas measured by HPLC against an internal standard.",
+      "normalized_text": "2 Methods All reactions used 1 mmol substrate in 5 mL solvent at 300 K for 2 hours. Yield was measured by HPLC against an internal standard.",
+      "raw_sha256": "9e41609aff620f5c848c2bc7a5443581a5a99345960337efa2211aa84a1dd634",
+      "normalized_sha256": "e5d022e32842dd9852976d6fe5204dad77cc2bcf98f2f7888ec810624caa686d"
+    },
+    {
+      "source_id": "P1",
+      "block_id": "p0001-b005",
+      "page": 1,
+      "block_index_on_page": 5,
+      "raw_text": "3 Results\nThe toy catalyst increased yield from 40% (control) to 55%, a 15 percentage-point\ngain. The effect was not tested at other temperatures.",
+      "normalized_text": "3 Results The toy catalyst increased yield from 40% (control) to 55%, a 15 percentage-point gain. The effect was not tested at other temperatures.",
+      "raw_sha256": "e2c6af2d75175f2b6c4a69bc540375de8f98b00973a64c88c6c32c5042050975",
+      "normalized_sha256": "0349d6f0204b305ab0f78585d8f9a9f498dc73d5675234be6d5f876d225726d3"
+    },
+    {
+      "source_id": "P1",
+      "block_id": "p0001-b006",
+      "page": 1,
+      "block_index_on_page": 6,
+      "raw_text": "4 Discussion\nThe gain is consistent with the proposed mechanism, but the single temperature\nmeans the result is not general. No error bars were reported.",
+      "normalized_text": "4 Discussion The gain is consistent with the proposed mechanism, but the single temperature means the result is not general. No error bars were reported.",
+      "raw_sha256": "4b081f775b12f1237eb75d41b886b4d7d040e05bd0d63ab4f9955ba56d002d63",
+      "normalized_sha256": "41d216ee746965422585351da1c1c9d981758a5d93332db63f522880a3818643"
+    },
+    {
+      "source_id": "P1",
+      "block_id": "p0001-b007",
+      "page": 1,
+      "block_index_on_page": 7,
+      "raw_text": "5 Conclusion\nThe toy catalyst raises yield at 300 K. Generality across temperatures remains\nuntested.",
+      "normalized_text": "5 Conclusion The toy catalyst raises yield at 300 K. Generality across temperatures remains untested.",
+      "raw_sha256": "6908c9da69e06dbdf083e00aa13dbd2ec4172cb25dff3d3bec6455fed302bd09",
+      "normalized_sha256": "4dd744e66c8345b9ae7a6300ef6034dfc7da6515e6469c28525126afff396f1b"
+    },
+    {
+      "source_id": "P1",
+      "block_id": "p0001-b008",
+      "page": 1,
+      "block_index_on_page": 8,
+      "raw_text": "References\n[1] A. Author. J. Smoke Tests 1 (2026) 1-2.",
+      "normalized_text": "References [1] A. Author. J. Smoke Tests 1 (2026) 1-2.",
+      "raw_sha256": "dcfa3ad9d549bf165c3cf0f7a5a9901599c30656d06618591acbd8256d6e9616",
+      "normalized_sha256": "a66fb803aa79c2159c75abdebbde26e813500c79df9c01890db24bbb04f19bb8"
+    }
+  ],
+  "checks": {
+    "status": "pass",
+    "duplicate_block_ids": [],
+    "warnings": []
+  },
+  "counts": {
+    "documents": 1,
+    "blocks": 8
+  }
+}

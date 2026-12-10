@@ -1,0 +1,29 @@
+Synthetic Paper: A Toy Example for Pipeline Testing
+Author: Test Fixture. Journal of Smoke Tests, 2026.
+
+Abstract
+We tested whether a toy catalyst increases reaction yield. The catalyst raised
+yield from 40% to 55% at 300 K.
+
+1 Introduction
+Catalysts are widely used. The open question is whether the toy catalyst changes
+yield under ambient conditions.
+
+2 Methods
+All reactions used 1 mmol substrate in 5 mL solvent at 300 K for 2 hours. Yield
+was measured by HPLC against an internal standard.
+
+3 Results
+The toy catalyst increased yield from 40% (control) to 55%, a 15 percentage-point
+gain. The effect was not tested at other temperatures.
+
+4 Discussion
+The gain is consistent with the proposed mechanism, but the single temperature
+means the result is not general. No error bars were reported.
+
+5 Conclusion
+The toy catalyst raises yield at 300 K. Generality across temperatures remains
+untested.
+
+References
+[1] A. Author. J. Smoke Tests 1 (2026) 1-2.

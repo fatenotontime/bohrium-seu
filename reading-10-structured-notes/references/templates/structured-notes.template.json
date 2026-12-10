@@ -1,0 +1,84 @@
+{
+  "schema": "StructuredNotes/v1",
+  "case_id": "<copy the exact case_id from input/case.json>",
+  "document_id": null,
+  "paper_card": {
+    "research_question": {
+      "text": "the specific question the paper sets out to answer",
+      "evidence": [
+        {"source_id": "P1", "block_id": "p0001-b002", "page": 1, "quote": "verbatim sentence stating the aim"}
+      ]
+    },
+    "hypothesis": {
+      "text": "stated or implied hypothesis, or null if none",
+      "evidence": []
+    },
+    "data": {
+      "text": {"datasets": [], "samples": [], "n": null, "provenance": ""},
+      "evidence": [
+        {"source_id": "P1", "block_id": "p0003-b001", "page": 3, "quote": "verbatim description of the data"}
+      ]
+    },
+    "methods": {
+      "text": {"technique": "", "conditions": []},
+      "evidence": []
+    },
+    "key_findings": {
+      "text": [],
+      "evidence": []
+    },
+    "limitations": {
+      "text": [],
+      "evidence": []
+    },
+    "conclusion": {
+      "text": "",
+      "evidence": []
+    },
+    "abbreviations": [
+      {"short": "", "long": "", "evidence": []}
+    ]
+  },
+  "section_notes": [
+    {
+      "note_id": "sec-1",
+      "heading": "exact heading text from the source",
+      "order": 1,
+      "purpose": "",
+      "method": null,
+      "results": null,
+      "conclusion": null,
+      "links_to": [],
+      "atomic_claims": [
+        {
+          "claim_id": "c-sec1-1",
+          "statement": "",
+          "polarity": "neutral",
+          "numeric_facts": [
+            {"value": null, "unit": null, "comparator": null, "conditions": [], "evidence": []}
+          ],
+          "evidence": []
+        }
+      ],
+      "evidence": []
+    }
+  ],
+  "knowledge_items": [
+    {
+      "item_id": "ki-1",
+      "type": "concept",
+      "term": "",
+      "aliases": [],
+      "statement": "",
+      "related": [],
+      "evidence": []
+    }
+  ],
+  "sources": [
+    {"source_id": "P1", "filename": "", "page_span": []}
+  ],
+  "uncertainty": [
+    {"kind": "not_reported", "pointer": "", "detail": ""}
+  ],
+  "change_records": []
+}

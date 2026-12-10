@@ -1,0 +1,12 @@
+{
+  "case_id": "synthetic-r10-smoke",
+  "output_contract": {
+    "case_id": "string",
+    "status": "string",
+    "paper_card": "object",
+    "section_notes": "array",
+    "knowledge_items": "array",
+    "sources": "array",
+    "uncertainty": "array"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "StructuredNotes/v1",
+  "case_id": "synthetic-r10-smoke",
+  "paper_card": {
+    "research_question": {
+      "text": "Does the toy catalyst change reaction yield under ambient conditions?",
+      "evidence": [{"source_id": "P1", "block_id": "p0001-b003", "page": 1, "quote": "The open question is whether the toy catalyst changes yield under ambient conditions."}]
+    },
+    "data": {"text": {"n": "1 mmol substrate", "provenance": "single batch"}, "evidence": [{"source_id": "P1", "block_id": "p0001-b004", "page": 1, "quote": "All reactions used 1 mmol substrate in 5 mL solvent at 300 K for 2 hours."}]},
+    "methods": {"text": {"technique": "HPLC vs internal standard", "conditions": ["300 K", "2 hours", "5 mL solvent"]}, "evidence": [{"source_id": "P1", "block_id": "p0001-b004", "page": 1, "quote": "Yield was measured by HPLC against an internal standard."}]},
+    "key_findings": {"text": ["Yield rose from 40% to 55% at 300 K (15 pp gain)."], "evidence": [{"source_id": "P1", "block_id": "p0001-b005", "page": 1, "quote": "The toy catalyst increased yield from 40% (control) to 55%, a 15 percentage-point gain."}]},
+    "limitations": {"text": ["Single temperature; no error bars."], "evidence": [{"source_id": "P1", "block_id": "p0001-b006", "page": 1, "quote": "The gain is consistent with the proposed mechanism, but the single temperature means the result is not general."}]},
+    "conclusion": {"text": "The catalyst raises yield at 300 K; generality untested.", "evidence": [{"source_id": "P1", "block_id": "p0001-b007", "page": 1, "quote": "Generality across temperatures remains untested."}]}
+  },
+  "section_notes": [
+    {"note_id": "sec-2", "heading": "2 Methods", "order": 2, "purpose": "Defines reaction and measurement conditions.", "method": "1 mmol substrate, 5 mL solvent, 300 K, 2 h; HPLC vs internal standard.", "results": null, "conclusion": null, "links_to": ["sec-3"], "atomic_claims": [], "evidence": [{"source_id": "P1", "block_id": "p0001-b004", "page": 1, "quote": "1 mmol substrate in 5 mL solvent at 300 K for 2 hours"}]},
+    {"note_id": "sec-3", "heading": "3 Results", "order": 3, "purpose": "Reports the yield effect.", "method": null, "results": "40% to 55%; not tested at other temperatures.", "conclusion": null, "links_to": ["sec-2", "sec-4"], "atomic_claims": [{"claim_id": "c-sec3-1", "statement": "Toy catalyst raises yield from 40% to 55% at 300 K.", "polarity": "supports", "numeric_facts": [{"value": 55, "unit": "%", "comparator": ">", "conditions": ["300 K"], "evidence": [{"source_id": "P1", "block_id": "p0001-b005", "page": 1, "quote": "increased yield from 40% (control) to 55%"}]}], "evidence": [{"source_id": "P1", "block_id": "p0001-b005", "page": 1, "quote": "The effect was not tested at other temperatures."}]}], "evidence": [{"source_id": "P1", "block_id": "p0001-b005", "page": 1, "quote": "The toy catalyst increased yield from 40% (control) to 55%"}]}
+  ],
+  "knowledge_items": [
+    {"item_id": "ki-toycat", "type": "material", "term": "toy catalyst", "aliases": [], "statement": "Catalyst that raised yield at 300 K.", "related": [], "evidence": [{"source_id": "P1", "block_id": "p0001-b005", "page": 1, "quote": "The toy catalyst increased yield"}]}
+  ],
+  "sources": [{"source_id": "P1", "filename": "material.txt", "page_span": [1, 1]}],
+  "uncertainty": [{"kind": "not_reported", "pointer": "sec-3", "detail": "No error bars; single temperature."}],
+  "change_records": []
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "r10-notes-validation/local-v0.1",
+  "generated_at": "2026-12-10T15:56:40.332624+00:00",
+  "stats": {
+    "locators": 11,
+    "exact": 11,
+    "overlap": 0,
+    "unmatched": 0,
+    "bad_source": 0,
+    "bad_page": 0,
+    "covered": 11,
+    "coverage": 1.0,
+    "matched_blocks": 5
+  },
+  "findings": [
+    {
+      "pointer": "paper_card.research_question",
+      "source_id": "P1",
+      "block_id": "p0001-b003",
+      "page": 1,
+      "status": "exact"
+    },
+    {
+      "pointer": "paper_card.data",
+      "source_id": "P1",
+      "block_id": "p0001-b004",
+      "page": 1,
+      "status": "exact"
+    },
+    {
+      "pointer": "paper_card.methods",
+      "source_id": "P1",
+      "block_id": "p0001-b004",
+      "page": 1,
+      "status": "exact"
+    },
+    {
+      "pointer": "paper_card.key_findings",
+      "source_id": "P1",
+      "block_id": "p0001-b005",
+      "page": 1,
+      "status": "exact"
+    },
+    {
+      "pointer": "paper_card.limitations",
+      "source_id": "P1",
+      "block_id": "p0001-b006",
+      "page": 1,
+      "status": "exact"
+    },
+    {
+      "pointer": "paper_card.conclusion",
+      "source_id": "P1",
+      "block_id": "p0001-b007",
+      "page": 1,
+      "status": "exact"
+    },
+    {
+      "pointer": "note.sec-2",
+      "source_id": "P1",
+      "block_id": "p0001-b004",
+      "page": 1,
+      "status": "exact"
+    },
+    {
+      "pointer": "note.sec-3",
+      "source_id": "P1",
+      "block_id": "p0001-b005",
+      "page": 1,
+      "status": "exact"
+    },
+    {
+      "pointer": "claim.c-sec3-1",
+      "source_id": "P1",
+      "block_id": "p0001-b005",
+      "page": 1,
+      "status": "exact"
+    },
+    {
+      "pointer": "numeric.c-sec3-1",
+      "source_id": "P1",
+      "block_id": "p0001-b005",
+      "page": 1,
+      "status": "exact"
+    },
+    {
+      "pointer": "knowledge_item.ki-toycat",
+      "source_id": "P1",
+      "block_id": "p0001-b005",
+      "page": 1,
+      "status": "exact"
+    }
+  ],
+  "ok": true
+}
