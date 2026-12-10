@@ -5,3 +5,4 @@
 | 赛题 | 作品 |
 | --- | --- |
 | 阅读 14 · Nanopublication | [nanopub-evidence-audit](reading-14-nanopublication/SKILL.md) |
+| 阅读 15 · Knowledge Graphs from Research Literature | [literature-evidence-graph](reading-15-knowledge-graphs/SKILL.md) |

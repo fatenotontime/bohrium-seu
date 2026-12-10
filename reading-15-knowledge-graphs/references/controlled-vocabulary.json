@@ -1,0 +1,256 @@
+{
+  "schema": "r15-controlled-vocabulary/v0.1",
+  "node_types": {
+    "Concept": "An abstract scientific concept or task (e.g. CSP, polymorphism).",
+    "Method": "A named computational or experimental method.",
+    "Software": "A named software package or implementation.",
+    "Material": "A chemical substance or crystal system (e.g. celecoxib).",
+    "Polymorph": "A concrete crystal form / polymorph instance.",
+    "Sample": "A physically or experimentally distinct sample or batch.",
+    "ModelInstance": "A concrete trained model or parameter set instance.",
+    "Dataset": "A named dataset, benchmark set or training corpus.",
+    "Condition": "A paper-scoped experimental/computational condition.",
+    "Property": "A measurable or computed property.",
+    "Measurement": "A reported value tied to a property and conditions.",
+    "Claim": "An author assertion or a cited assertion kept as a claim node.",
+    "Study": "A cited or current study/work as an object of attribution."
+  },
+  "instance_types": [
+    "Dataset",
+    "Material",
+    "Measurement",
+    "ModelInstance",
+    "Polymorph",
+    "Sample"
+  ],
+  "mergeable_types": [
+    "Concept",
+    "Method",
+    "Property",
+    "Software"
+  ],
+  "never_merge_types": [
+    "Condition"
+  ],
+  "mention_roles": {
+    "author_claim": "The paper's own assertion or result.",
+    "cited_work": "A paraphrase or description of another work.",
+    "background": "Background/definition text without a claimed result.",
+    "method_description": "Description of the method used by the paper.",
+    "result_report": "A result/measurement reported by the paper."
+  },
+  "assertion_origins": {
+    "author_direct": "Directly asserted by the owning paper.",
+    "cited_paraphrase": "Attributed by the paper to another work.",
+    "model_inference": "Proposed by the extraction model; not admitted in v0.1."
+  },
+  "alignment_decisions": [
+    "merge",
+    "no_merge",
+    "uncertain"
+  ],
+  "match_bases": [
+    "abbreviation",
+    "different_conditions",
+    "different_scope",
+    "exact_label",
+    "numeric_value",
+    "other",
+    "shared_citation",
+    "shared_term",
+    "synonym"
+  ],
+  "conflict_kinds": {
+    "genuine_conflict": "Same condition, incompatible claims/values.",
+    "measurement_disagreement": "Reported values disagree; condition relation may be unknown.",
+    "scope_difference": "Different conditions/scope; not a contradiction.",
+    "not_reported": "A searched concept/result is absent from the named sources.",
+    "uncertain": "Relationship unresolved; retained without asserting conflict."
+  },
+  "condition_relations": [
+    "different",
+    "same",
+    "unknown"
+  ],
+  "edge_types": {
+    "uses_method": {
+      "subject": [
+        "Claim",
+        "Measurement",
+        "Study"
+      ],
+      "object": [
+        "Method",
+        "Software"
+      ],
+      "description": "A study/claim/measurement uses a method or software."
+    },
+    "computed_with": {
+      "subject": [
+        "Claim",
+        "Measurement",
+        "Property"
+      ],
+      "object": [
+        "Method",
+        "ModelInstance",
+        "Software"
+      ],
+      "description": "A value/property was computed with a method/model."
+    },
+    "measured_by": {
+      "subject": [
+        "Claim",
+        "Measurement"
+      ],
+      "object": [
+        "Method",
+        "Software"
+      ],
+      "description": "A measurement was obtained with a method/software."
+    },
+    "predicts_structure": {
+      "subject": [
+        "Method",
+        "ModelInstance",
+        "Study"
+      ],
+      "object": [
+        "Material",
+        "Polymorph"
+      ],
+      "description": "A method/study/model predicts a crystal structure."
+    },
+    "ranks": {
+      "subject": [
+        "Method",
+        "Study"
+      ],
+      "object": [
+        "Measurement",
+        "Polymorph"
+      ],
+      "description": "A method/study ranks polymorphs or structures."
+    },
+    "is_polymorph_of": {
+      "subject": [
+        "Polymorph"
+      ],
+      "object": [
+        "Material"
+      ],
+      "description": "A concrete polymorph belongs to a material system."
+    },
+    "has_condition": {
+      "subject": [
+        "Claim",
+        "Measurement",
+        "Study"
+      ],
+      "object": [
+        "Condition"
+      ],
+      "description": "A claim/measurement is scoped by a condition."
+    },
+    "reports_property": {
+      "subject": [
+        "Claim",
+        "Measurement",
+        "Study"
+      ],
+      "object": [
+        "Property"
+      ],
+      "description": "A study/claim/measurement reports a property."
+    },
+    "trained_on": {
+      "subject": [
+        "ModelInstance"
+      ],
+      "object": [
+        "Dataset"
+      ],
+      "description": "A model instance was trained on a dataset."
+    },
+    "derived_from": {
+      "subject": [
+        "Dataset",
+        "Measurement",
+        "ModelInstance"
+      ],
+      "object": [
+        "Dataset",
+        "Method",
+        "Study"
+      ],
+      "description": "Derived or transferred from another artefact/work."
+    },
+    "faster_than": {
+      "subject": [
+        "Method",
+        "Software"
+      ],
+      "object": [
+        "Method",
+        "Software"
+      ],
+      "description": "A performance comparison about speed."
+    },
+    "more_accurate_than": {
+      "subject": [
+        "Method",
+        "ModelInstance",
+        "Software"
+      ],
+      "object": [
+        "Method",
+        "ModelInstance",
+        "Software"
+      ],
+      "description": "A performance comparison about accuracy."
+    },
+    "cites_work": {
+      "subject": [
+        "Claim",
+        "Study"
+      ],
+      "object": [
+        "Study"
+      ],
+      "description": "Attribution edge from a claim/study to a cited work."
+    },
+    "supports": {
+      "subject": [
+        "Claim",
+        "Measurement",
+        "Study"
+      ],
+      "object": [
+        "Claim"
+      ],
+      "description": "Evidence supports a claim."
+    },
+    "contradicts": {
+      "subject": [
+        "Claim",
+        "Measurement"
+      ],
+      "object": [
+        "Claim",
+        "Measurement"
+      ],
+      "description": "A genuine contradiction candidate; requires conflict review."
+    }
+  },
+  "directions": [
+    "object_to_subject",
+    "subject_to_object"
+  ],
+  "query_statuses": [
+    "conflict",
+    "empty",
+    "invalid",
+    "ok",
+    "unexpected_nonempty"
+  ]
+}

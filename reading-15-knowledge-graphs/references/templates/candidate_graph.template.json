@@ -1,0 +1,88 @@
+{
+  "schema": "r15-candidate-graph/v0.1",
+  "case_id": "REPLACE_WITH_INPUT_CASE_ID",
+  "_instructions": "Replace every placeholder. Each node is paper-scoped. Each mention and each edge evidence item must quote a real paragraph from input/ and match the Step-1 index. Delete examples you do not need; keep the graph small and exact.",
+  "nodes": [
+    {
+      "candidate_id": "P1-concept-example",
+      "node_type": "Concept",
+      "label": "REPLACE exact concept label",
+      "mentions": [
+        {
+          "source_id": "P1",
+          "paragraph_id": "REPLACE_WITH_REAL_PARAGRAPH_ID",
+          "quote": "REPLACE exact short quote from that paragraph",
+          "mention_role": "author_claim"
+        }
+      ],
+      "properties": {}
+    },
+    {
+      "candidate_id": "P2-concept-example",
+      "node_type": "Concept",
+      "label": "REPLACE exact concept label",
+      "mentions": [
+        {
+          "source_id": "P2",
+          "paragraph_id": "REPLACE_WITH_REAL_PARAGRAPH_ID",
+          "quote": "REPLACE exact short quote from that paragraph",
+          "mention_role": "author_claim"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "edges": [
+    {
+      "candidate_id": "e-example",
+      "edge_type": "REPLACE_WITH_VOCABULARY_EDGE",
+      "subject": "P1-concept-example",
+      "object": "P1-concept-example",
+      "direction": "subject_to_object",
+      "assertion_origin": "author_direct",
+      "cited_work": null,
+      "conditions": [],
+      "evidence": [
+        {
+          "source_id": "P1",
+          "paragraph_id": "REPLACE_WITH_REAL_PARAGRAPH_ID",
+          "quote": "REPLACE exact short quote from that paragraph"
+        }
+      ],
+      "properties": {}
+    }
+  ],
+  "alignments": [
+    {
+      "candidate_id": "a-example",
+      "left": "P1-concept-example",
+      "right": "P2-concept-example",
+      "decision": "uncertain",
+      "reason": "REPLACE why this is merge/no_merge/uncertain, including condition or instance differences.",
+      "match_basis": ["shared_term"],
+      "condition_relation": "unknown",
+      "conditions_left": [],
+      "conditions_right": [],
+      "identity_evidence": [],
+      "instance_identity": false
+    }
+  ],
+  "conflicts": [
+    {
+      "candidate_id": "c-example",
+      "kind": "not_reported",
+      "left": "P1-concept-example",
+      "right": "P2-concept-example",
+      "condition_relation": "unknown",
+      "description": "REPLACE the boundary or conflict; do not call different conditions a conflict.",
+      "evidence": [],
+      "absence_evidence": [
+        {
+          "source_id": "P1",
+          "paragraph_id": "REPLACE_WITH_REAL_PARAGRAPH_ID",
+          "terms": ["REPLACE_TERM_THAT_IS_ACTUALLY_ABSENT"]
+        }
+      ]
+    }
+  ]
+}

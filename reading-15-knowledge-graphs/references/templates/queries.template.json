@@ -1,0 +1,54 @@
+{
+  "schema": "r15-query-spec/v0.1",
+  "case_id": "CASE_ID",
+  "queries": [
+    {
+      "query_id": "Q1",
+      "requirement": "shared_concepts_with_per_paper_differences",
+      "operator": "shared_concepts",
+      "params": {}
+    },
+    {
+      "query_id": "Q2",
+      "requirement": "method_or_material_performance_evidence_chain",
+      "operator": "evidence_chain",
+      "params": {
+        "seed_node_types": [
+          "Method",
+          "Material"
+        ],
+        "max_depth": 2,
+        "max_paths": 25
+      }
+    },
+    {
+      "query_id": "Q3",
+      "requirement": "conflicts_and_not_reported_boundaries",
+      "operator": "conflicts_boundaries",
+      "params": {}
+    },
+    {
+      "query_id": "Q4",
+      "requirement": "alias_and_abbreviation_alignment_audit",
+      "operator": "alias_alignment",
+      "params": {}
+    },
+    {
+      "query_id": "Q5",
+      "requirement": "honest_empty_result_probe",
+      "operator": "term_probe",
+      "params": {
+        "terms": [
+          "r15-absent-term-probe"
+        ],
+        "expected_absent": true
+      }
+    },
+    {
+      "query_id": "Q6",
+      "requirement": "condition_isolation_and_scope",
+      "operator": "condition_scope",
+      "params": {}
+    }
+  ]
+}
