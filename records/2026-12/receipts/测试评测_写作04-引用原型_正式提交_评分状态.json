@@ -1,0 +1,24 @@
+{
+  "time": "2026-12-07T12:37:12.5366513+08:00",
+  "attempt_id": 149538,
+  "challenge_id": "product-arena-03-429cc14d",
+  "status": "submitted",
+  "score": 0.0,
+  "scoring": {
+    "actionNeeded": null,
+    "displayScore": null,
+    "overrideInEffect": false,
+    "provisionalScore": null,
+    "scoreIsFinal": false,
+    "scoreMax": 100.0,
+    "state": "queued",
+    "workerStatus": null,
+    "zeroEvidence": {},
+    "zeroReason": null
+  },
+  "queue": null,
+  "exec_status": null,
+  "bundle_status": null,
+  "bundle_available": null,
+  "updated_at": "2026-12-07T12:30:02+08:00"
+}

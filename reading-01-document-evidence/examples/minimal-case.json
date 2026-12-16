@@ -1,0 +1,57 @@
+{
+  "note": "Illustrative shape only. This is not a case answer, not extracted paper text, and not an official contract.",
+  "schema": "canonical-document/v1",
+  "case_id": "example-case-id",
+  "source": {
+    "source_id": "example",
+    "path": "example.pdf",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "page_count": 1
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.0,
+      "height": 842.0,
+      "columns": 1,
+      "content_bbox": [40.0, 50.0, 555.0, 800.0],
+      "layout_confidence": 0.5,
+      "reading_order_block_ids": ["p001-b000"]
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "p001-b000",
+      "page": 1,
+      "type": "text",
+      "bbox": [40.0, 50.0, 555.0, 80.0],
+      "text": "Example text is intentionally not real paper content.",
+      "kind": "body",
+      "disposition": "included",
+      "reading_order": 1,
+      "locator": {
+        "type": "pdf_page_region",
+        "page": 1,
+        "bbox": [40.0, 50.0, 555.0, 80.0],
+        "coordinate_system": "pdf_points_top_left_origin",
+        "locator_quality": "native_bbox"
+      },
+      "source_tool": "example",
+      "schema_version": "example/v1",
+      "extract_status": "ok"
+    }
+  ],
+  "reading_order": ["p001-b000"],
+  "relations": [],
+  "ocr": {
+    "status": "not_needed",
+    "performed": false,
+    "needed_pages": [],
+    "reason": "Example only."
+  },
+  "reconciliation": {},
+  "provenance": {
+    "skill_version": "example",
+    "generated_at": "2026-12-08T00:00:00+00:00"
+  }
+}

@@ -1,0 +1,4 @@
+# Reading 01 preferred set. No package is mandatory; see SKILL.md for fallbacks.
+PyMuPDF>=1.27,<2
+pdfplumber>=0.11
+PyYAML>=6

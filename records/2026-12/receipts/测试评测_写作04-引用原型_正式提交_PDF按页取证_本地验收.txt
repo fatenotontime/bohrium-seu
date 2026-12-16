@@ -1,0 +1,47 @@
+1_Duan_2017_NatCommun_NiFe-MOF-array.pdf | PDF pages 7 | text-layer locators
+[2.7 times higher] PDF page 3
+                                                       benchmark OER catalyst IrO2, NiFe-MOF shows a signiﬁcantly
+                                                                  smaller overpotential @10 mA cm  2 (240 versus 320 mV) and
+                                                                      2.7 times higher current density at 1.7 V versus RHE (300 versus
+                                                         80 mA cm   2). Moreover, assuming all the Ni and Fe sites inside
+                                                  NiFe-MOF are involved in OER, the TOF of 3.8 s  1 is obtained
+[assuming all the Ni and Fe] PDF page 3
+                                                                  smaller overpotential @10 mA cm  2 (240 versus 320 mV) and
+                                                                      2.7 times higher current density at 1.7 V versus RHE (300 versus
+                                                         80 mA cm   2). Moreover, assuming all the Ni and Fe sites inside
+                                                  NiFe-MOF are involved in OER, the TOF of 3.8 s  1 is obtained
+                                                                       for NiFe-MOF at an overpotential of 400 mV. In contrast, the
+[1.5 V for 20 h] PDF page 4
+splitting20–22. Furthermore,  the  electrolytic  cell demonstrates     Second, the HER pathway in alkaline media could be the
+excellent  stability in a prolonged chronoamperometric  test at   Volmer–Heyrovsky process or Volmer–Tafel pathways:
+1.5 V for 20 h (inset of Fig. 4d). The durability of water electro-
+                                                      H2O þ e ! Hads þ OH  ð VolmerÞ          ð5Þlysis is further supported by the almost identical LSVs (Fig. 4d),
+X-ray diffraction proﬁles (Supplementary Fig. 18), and scanning     and
+[no-hit-pdf-probe] No text-layer hit. Try a variant or inspect the relevant page.
+
+5_zhao2016184.pdf | PDF pages 10 | text-layer locators
+[0.86 s] PDF page 3
+UMOFNs/copper foam (Supplementary Fig. 21). The outstanding   Fig. 24)26. The ex situ extended X-ray absorption fine structure
+electrocatalytic  activity of NiCo-UMOFNs  is also explored by  (EXAFS) data and the best-fit analysis are summarized in Fig. 4a
+their high turnover frequency (TOF) (0.86 s−1 at an overpotential   and Supplementary Figs 25–27  (details on the EXAFS  fitting
+of 0.30 V), which is remarkably larger than that of Ni-UMOFNs   are given in the Supplementary Methods). While the dominant
+(0.18 s−1), Co-UMOFNs (0.09 s−1) and bulk NiCo-MOFs (0.15 s−1).   peak at 1.60 Å is assigned to the first shell coordination of M
+[all metal sites were electrochemically] PDF page 8
+S2) of the surface metal atoms, as well as with partially unsaturated oxygen on        catalysts. It should be noted that the metal content of NiCo-UMOFNs (17.2 wt%
+the sites of S1 (Supplementary Fig. 29b, denoted as 4L-S1-5-S2-6) and S2          Ni and 17.8 wt% Co) and bulk NiCo-MOFs (17.9 wt% Ni and 18.2 wt% Co) was
+(Supplementary Fig. 29c, denoted as 4L-S1-6-S2-5). As there were two (four) sets     quantified by ICP-MS. We supposed that all metal sites were electrochemically
+of non-equivalent sites of the metal atoms in bulk NiCo-MOFs (NiCo-UMOFNs)     accessible by water for both UMOFNs and bulk MOFs during the following
+(Supplementary Fig. 25), the final spectra were the weighted sum of all              electrochemical measurement16,19.
+[1.50 V versus] PDF page 4
+NiCo-MOFs in O2-saturated 1 M KOH solution at a scan rate of 5 mV s−1. The dotted horizontal line is a guide to the eye showing a current density of
+10 mA cm−2. b, Tafel plots of NiCo-UMOFNs, Ni-UMOFNs, Co-UMOFNs and bulk NiCo-MOFs derived from Koutecky–Levich plots in O2-saturated 1 M
+KOH solution. c, RRDE measurement of NiCo-UMOFNs in O2-saturated 1 M KOH solution at a rotation speed of 1,500 r.p.m. (ring potential: 1.50 V versus
+RHE). d, Faraday eﬃciency testing of NiCo-UMOFNs using the RRDE technique in N2-saturated 1 M KOH solution. The inset presents the Faraday
+eﬃciency testing mechanism of the RRDE, the black columns on the sides are Pt ring electrodes. The Pt ring electrode and glassy-carbon electrode are
+
+本地合成表格.pdf | PDF pages 2 | text-layer locators
+[Target] PDF page 2
+Sample              Activity (mA/cm2)
+Control             80
+Target              300
+Measured at 1.7 V versus RHE

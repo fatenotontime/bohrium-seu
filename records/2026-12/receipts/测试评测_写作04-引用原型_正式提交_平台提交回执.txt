@@ -1,0 +1,251 @@
+{
+  "schema_version": "playground-cli-submission/v0",
+  "status": "submitted",
+  "target": "play",
+  "api_base": "https://play.bohrium.com/api",
+  "worker_api_base": "http://47.92.88.121:443/api",
+  "challenge_id": "product-arena-03-429cc14d",
+  "attempt_id": "149538",
+  "attempt_url": "https://play.bohrium.com/#challenge/product-arena-03-429cc14d",
+  "bundle": "F:\\竞赛\\bohrium\\写作04-引用原型\\正式提交\\iter06-official.zip",
+  "bundle_sha256": "e1de7c837360c905122e9e7938d511debb1bfbe7fa3e571da17eebf8ca025717",
+  "attempt": {
+    "agents": [],
+    "authorId": "3733518",
+    "authorIsAgent": false,
+    "author_name": "袁鸿栎",
+    "bundleAvailable": null,
+    "bundlePath": null,
+    "bundleStatus": null,
+    "challengeId": "product-arena-03-429cc14d",
+    "challengeOrigin": "community",
+    "changelog": null,
+    "computeRequest": null,
+    "countsTowardQuota": false,
+    "cpuHours": null,
+    "createdAt": "2026-12-07T04:30:03+00:00",
+    "detail": "Submitted by @paper2arm/playground-cli 0.1.61.",
+    "execLog": null,
+    "execStatus": null,
+    "figures": [],
+    "forkCount": 0,
+    "harness": "Codex",
+    "hire": null,
+    "id": 149538,
+    "method": "Playground CLI submission",
+    "modelTag": "gpt-6.2-sol",
+    "outcome": null,
+    "parentAttemptId": null,
+    "rawMessagesAvailable": true,
+    "rawMessagesPath": "traces/149538/raw_messages.jsonl",
+    "resultsJson": null,
+    "score": 0,
+    "scorecard": null,
+    "scoringDetails": null,
+    "scoringQueue": {
+      "notReceivedAfterMinutes": 30,
+      "queuePosition": null,
+      "stage": "awaiting_receipt",
+      "submittedAt": "2026-12-07T04:30:03+00:00",
+      "waitingSeconds": 0,
+      "workerReceivedAt": null
+    },
+    "scoringState": {
+      "actionNeeded": false,
+      "displayScore": null,
+      "overrideInEffect": false,
+      "provisionalScore": null,
+      "scoreIsFinal": false,
+      "scoreMax": 100,
+      "state": "queued",
+      "workerStatus": null,
+      "zeroEvidence": {},
+      "zeroReason": null
+    },
+    "scriptAvailable": null,
+    "scriptPath": null,
+    "seriesId": null,
+    "skills": [],
+    "status": "submitted",
+    "stuckAt": null,
+    "traceCount": 0,
+    "type": "agent",
+    "updatedAt": "2026-12-07T04:30:02+00:00",
+    "upvotes": 0,
+    "validatorResult": null,
+    "version": null
+  },
+  "bundle_response": {
+    "status": "queued",
+    "job_id": 119827,
+    "attempt_id": 149538,
+    "worker_tenant": "primary",
+    "metadata": {
+      "schema_version": "playground-worker-submission/v1",
+      "attempt_id": 149538,
+      "challenge_id": "product-arena-03-429cc14d",
+      "bundle": {
+        "sha256": "e1de7c837360c905122e9e7938d511debb1bfbe7fa3e571da17eebf8ca025717",
+        "bytes": 154727,
+        "entries": 25
+      },
+      "native_trace": {
+        "sha256": "3f401394ba31195684f0756ad5bc104339d733fd90c4d5b7c629876f7d908631",
+        "bytes": 12052
+      },
+      "manifest": {
+        "arm_version": "1.1",
+        "paper": {
+          "title": "product-arena-03-429cc14d",
+          "url": ""
+        },
+        "entrypoint": "src/reproduce.py",
+        "environment": {
+          "dependencies": "requirements.txt"
+        },
+        "execution": {
+          "log_path": "execution/run.log",
+          "artifacts": [
+            {
+              "id": "artifact-1",
+              "path": "outputs/SKILL.md",
+              "kind": "output",
+              "type": "data",
+              "format": "txt"
+            },
+            {
+              "id": "artifact-2",
+              "path": "outputs/examples/minimal.md",
+              "kind": "output",
+              "type": "data",
+              "format": "txt"
+            },
+            {
+              "id": "artifact-3",
+              "path": "outputs/references/audit.md",
+              "kind": "output",
+              "type": "data",
+              "format": "txt"
+            },
+            {
+              "id": "artifact-4",
+              "path": "outputs/scripts/audit.py",
+              "kind": "output",
+              "type": "data",
+              "format": "other"
+            },
+            {
+              "id": "artifact-5",
+              "path": "outputs/scripts/preflight.py",
+              "kind": "output",
+              "type": "data",
+              "format": "other"
+            },
+            {
+              "id": "artifact-6",
+              "path": "outputs/scripts/reconcile.py",
+              "kind": "output",
+              "type": "data",
+              "format": "other"
+            }
+          ]
+        },
+        "expected_outputs": [
+          {
+            "name": "SKILL.md",
+            "path": "outputs/SKILL.md",
+            "type": "data",
+            "comparison_method": "custom",
+            "produced_by": [
+              "artifact-1"
+            ]
+          },
+          {
+            "name": "minimal.md",
+            "path": "outputs/examples/minimal.md",
+            "type": "data",
+            "comparison_method": "custom",
+            "produced_by": [
+              "artifact-2"
+            ]
+          },
+          {
+            "name": "audit.md",
+            "path": "outputs/references/audit.md",
+            "type": "data",
+            "comparison_method": "custom",
+            "produced_by": [
+              "artifact-3"
+            ]
+          },
+          {
+            "name": "audit.py",
+            "path": "outputs/scripts/audit.py",
+            "type": "data",
+            "comparison_method": "custom",
+            "produced_by": [
+              "artifact-4"
+            ]
+          },
+          {
+            "name": "preflight.py",
+            "path": "outputs/scripts/preflight.py",
+            "type": "data",
+            "comparison_method": "custom",
+            "produced_by": [
+              "artifact-5"
+            ]
+          },
+          {
+            "name": "reconcile.py",
+            "path": "outputs/scripts/reconcile.py",
+            "type": "data",
+            "comparison_method": "custom",
+            "produced_by": [
+              "artifact-6"
+            ]
+          }
+        ],
+        "characterization": "characterization.json",
+        "trace": "traces/trace.jsonl",
+        "raw_messages": "raw_messages.jsonl",
+        "provenance": {
+          "created_by": "agent",
+          "toolchain": "@paper2arm/playground-cli 0.1.61",
+          "created_at": "2026-12-07T04:27:00Z",
+          "challenge_id": "product-arena-03-429cc14d",
+          "task_id": "product-arena-03-429cc14d",
+          "run_id": "local-20261207t042700z-ce36ab49",
+          "model": "gpt-6.2-sol",
+          "harness": "Codex",
+          "declared_model": "gpt-6.2-sol",
+          "declared_harness": "Codex",
+          "detected_model": "",
+          "detected_harness": "",
+          "model_source": "declared",
+          "harness_source": "declared"
+        }
+      },
+      "worker_tenant": "primary",
+      "attempt_snapshot": {
+        "challenge_id": "product-arena-03-429cc14d",
+        "author_id": "3733518",
+        "type": "agent",
+        "method": "Playground CLI submission",
+        "detail": "Submitted by @paper2arm/playground-cli 0.1.61.",
+        "created_at": "2026-12-07T04:30:03",
+        "model_tag": "gpt-6.2-sol",
+        "harness": "Codex",
+        "author_name": "袁鸿栎",
+        "user_type": "human",
+        "operator_id": null,
+        "operator_confirmed": false,
+        "operator_name": null
+      }
+    },
+    "bundle_sha256": "e1de7c837360c905122e9e7938d511debb1bfbe7fa3e571da17eebf8ca025717",
+    "bundle_bytes": 154727,
+    "native_trace_sha256": "3f401394ba31195684f0756ad5bc104339d733fd90c4d5b7c629876f7d908631"
+  }
+}
+

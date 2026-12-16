@@ -1,0 +1,16 @@
+{
+  "challenge": "product-arena-03-429cc14d",
+  "bundle_sha256": "e1de7c837360c905122e9e7938d511debb1bfbe7fa3e571da17eebf8ca025717",
+  "content_sha256": {
+    "examples/minimal.md": "b9281e19f3f02edf4b96f40c152aa8ab2a5416bbc7c39e0c74fa24af47d7cad1",
+    "references/audit.md": "3b383d9e2a22b887dc776085b1959484edd8b18fe69a307a584a731825da6426",
+    "scripts/audit.py": "833a2dd5e93587d815bb8f4428a1c99802d39fb16e2062ea35ef19166a4d8eb5",
+    "scripts/preflight.py": "f76f1c4ed5130b43e303f46a8b283f6481856d9d96db1bd9aa5b0c24d646deef",
+    "scripts/reconcile.py": "172d0da17c146ff874d652508d0c116f7772504b8e3f9787c306a8aae739953f",
+    "SKILL.md": "6b7aceac912153e7db6297c8a02edf555c88dae6c55859aa388edec20218ddea"
+  },
+  "trace_events": 8,
+  "trace_sha256": "3f401394ba31195684f0756ad5bc104339d733fd90c4d5b7c629876f7d908631",
+  "model": "gpt-6.2-sol",
+  "harness": "Codex"
+}

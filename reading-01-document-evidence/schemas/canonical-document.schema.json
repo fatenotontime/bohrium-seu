@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.product-arena/schemas/canonical-document-v1.json",
+  "title": "CanonicalDocument/v1",
+  "description": "Internal Reading 01 evidence representation. It is not a platform tool request or response schema.",
+  "type": "object",
+  "required": [
+    "schema",
+    "case_id",
+    "source",
+    "pages",
+    "blocks",
+    "reading_order",
+    "relations",
+    "ocr",
+    "reconciliation",
+    "provenance"
+  ],
+  "properties": {
+    "schema": { "const": "canonical-document/v1" },
+    "case_id": { "type": "string", "minLength": 1 },
+    "source": {
+      "type": "object",
+      "required": ["source_id", "path", "sha256", "page_count"],
+      "properties": {
+        "source_id": { "type": ["string", "null"] },
+        "path": { "type": ["string", "null"] },
+        "input_relative_path": { "type": ["string", "null"] },
+        "sha256": { "type": ["string", "null"] },
+        "bytes": { "type": ["integer", "null"] },
+        "media_type": { "type": ["string", "null"] },
+        "page_count": { "type": ["integer", "null"] },
+        "extraction_tool": { "type": ["object", "null"] },
+        "locator_quality": { "type": ["string", "null"] }
+      },
+      "additionalProperties": true
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["page"],
+        "properties": {
+          "page": { "type": "integer", "minimum": 1 },
+          "width": { "type": ["number", "null"] },
+          "height": { "type": ["number", "null"] },
+          "rotation": { "type": "integer" },
+          "columns": { "type": "integer", "minimum": 1 },
+          "gutter_x": { "type": ["number", "null"] },
+          "content_bbox": { "type": ["array", "null"], "items": { "type": "number" }, "minItems": 4, "maxItems": 4 },
+          "layout_confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "layout_signals": { "type": "array", "items": { "type": "string" } },
+          "reading_order_block_ids": { "type": "array", "items": { "type": "string" } },
+          "ocr_candidate": { "type": "boolean" },
+          "unreadable": { "type": "boolean" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "block_id",
+          "page",
+          "type",
+          "bbox",
+          "text",
+          "kind",
+          "disposition",
+          "reading_order",
+          "locator",
+          "source_tool",
+          "schema_version",
+          "extract_status"
+        ],
+        "properties": {
+          "block_id": { "type": "string", "minLength": 1 },
+          "page": { "type": "integer", "minimum": 1 },
+          "source_order": { "type": ["integer", "null"] },
+          "type": { "enum": ["text", "image"] },
+          "bbox": {
+            "anyOf": [
+              { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4 },
+              { "type": "null" }
+            ]
+          },
+          "text": { "type": "string" },
+          "char_count": { "type": "integer", "minimum": 0 },
+          "line_count": { "type": "integer", "minimum": 0 },
+          "span_count": { "type": "integer", "minimum": 0 },
+          "span_ids": { "type": "array", "items": { "type": "string" } },
+          "avg_font_size": { "type": ["number", "null"] },
+          "max_font_size": { "type": ["number", "null"] },
+          "fonts": { "type": "array", "items": { "type": "string" } },
+          "kind": {
+            "enum": [
+              "title",
+              "author",
+              "abstract",
+              "section_heading",
+              "body",
+              "caption",
+              "table",
+              "formula",
+              "reference",
+              "header",
+              "footer",
+              "affiliation",
+              "metadata",
+              "figure",
+              "unreadable_region",
+              "unknown"
+            ]
+          },
+          "disposition": {
+            "enum": [
+              "included",
+              "excluded_boilerplate",
+              "excluded_front_matter",
+              "excluded_nontext",
+              "unreadable"
+            ]
+          },
+          "classification_confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "classification_signals": { "type": "array", "items": { "type": "string" } },
+          "reading_order": { "type": ["integer", "null"], "minimum": 1 },
+          "reading_zone": { "type": ["string", "null"] },
+          "section_path": { "type": "array", "items": { "type": "string" } },
+          "continuation": { "type": ["object", "null"] },
+          "caption_for": { "type": ["string", "null"] },
+          "caption_label": { "type": ["string", "null"] },
+          "table_structure": { "type": ["string", "null"] },
+          "formula_text": { "type": ["string", "null"] },
+          "locator": {
+            "type": "object",
+            "required": ["type"],
+            "properties": {
+              "type": { "enum": ["pdf_page_region", "pdf_page", "file", "chained_canonical_document", "text_span"] },
+              "page": { "type": ["integer", "null"] },
+              "bbox": { "type": ["array", "null"], "items": { "type": "number" }, "minItems": 4, "maxItems": 4 },
+              "coordinate_system": { "type": ["string", "null"] },
+              "locator_quality": { "type": ["string", "null"] },
+              "path": { "type": ["string", "null"] },
+              "sha256": { "type": ["string", "null"] }
+            },
+            "additionalProperties": true
+          },
+          "source_tool": { "type": ["string", "null"] },
+          "schema_version": { "type": ["string", "null"] },
+          "extract_status": { "enum": ["ok", "partial", "failed", "unsupported", "unreadable"] },
+          "locator_quality": { "type": "string" },
+          "warnings": { "type": "array", "items": { "type": "string" } }
+        },
+        "additionalProperties": true
+      }
+    },
+    "reading_order": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "from_block", "to_block"],
+        "properties": {
+          "type": { "enum": ["page_continuation", "column_continuation", "section_continuation"] },
+          "from_block": { "type": "string" },
+          "to_block": { "type": "string" },
+          "page_from": { "type": "integer" },
+          "page_to": { "type": "integer" },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "signals": { "type": "array", "items": { "type": "string" } },
+          "hyphenated": { "type": "boolean" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "ocr": {
+      "type": "object",
+      "required": ["status", "performed"],
+      "properties": {
+        "status": {
+          "enum": ["not_needed", "unconfirmed", "available", "used", "unavailable", "failed", "partial"]
+        },
+        "performed": { "type": "boolean" },
+        "needed_pages": { "type": "array" },
+        "reason": { "type": ["string", "null"] },
+        "capability": { "type": ["object", "null"] }
+      },
+      "additionalProperties": true
+    },
+    "reconciliation": { "type": "object" },
+    "unreadable_regions": { "type": "array" },
+    "non_text_regions": { "type": "array" },
+    "provenance": {
+      "type": "object",
+      "required": ["skill_version", "generated_at"],
+      "properties": {
+        "skill_version": { "type": "string" },
+        "generated_at": { "type": "string" },
+        "internal_evidence_schema": { "type": "string" },
+        "layout_method": { "type": "string" },
+        "coordinate_system": { "type": "string" },
+        "limits": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
