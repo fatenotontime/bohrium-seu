@@ -1,0 +1,37 @@
+[
+  {
+    "run_id": "demo",
+    "field": "epochs",
+    "state": "confirmed",
+    "value": "12",
+    "observations": [
+      {
+        "value": "12",
+        "locator": "run.log:27"
+      }
+    ]
+  },
+  {
+    "run_id": "demo",
+    "field": "seed",
+    "state": "missing",
+    "impact": "Exact split cannot be replayed.",
+    "observations": []
+  },
+  {
+    "run_id": "demo",
+    "field": "batch_size",
+    "state": "conflict",
+    "impact": "The effective training batch size is uncertain.",
+    "observations": [
+      {
+        "value": "8",
+        "locator": "config.yaml:7"
+      },
+      {
+        "value": "16",
+        "locator": "notes.md:19"
+      }
+    ]
+  }
+]

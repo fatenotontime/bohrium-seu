@@ -1,0 +1,4 @@
+# Reading 10. PyMuPDF for PDF input, lxml for JATS, jsonschema for gate validation.
+PyMuPDF>=1.27,<2
+lxml>=6
+jsonschema>=4.25

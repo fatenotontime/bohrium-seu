@@ -1,0 +1,52 @@
+{
+  "mode": "official",
+  "paper_card": {
+    "research_question": {
+      "status": "reported",
+      "value": "Synthetic example: does method X reproduce property Y?",
+      "evidence": [{"block_id": "blk-EXTRACT", "quote": "verbatim short quote from the extracted block"}]
+    },
+    "data_materials": {"status": "not_reported", "value": null, "evidence": []},
+    "methods_conditions": {"status": "reported", "value": "Synthetic method description.", "evidence": [{"block_id": "blk-EXTRACT", "quote": "verbatim short quote"}]},
+    "findings": {"status": "reported", "value": "Synthetic finding with one number.", "evidence": [{"block_id": "blk-EXTRACT", "quote": "verbatim short quote with 1.23"}]},
+    "conclusions": {"status": "not_reported", "value": null, "evidence": []},
+    "author_stated_limitations": {"status": "not_reported", "value": null, "evidence": []},
+    "design_bounds": {"status": "not_reported", "value": null, "evidence": []},
+    "not_reported": {"status": "not_reported", "value": ["Synthetic example: item not reported."], "evidence": []}
+  },
+  "sections": {
+    "sec-EXTRACT": {
+      "note_status": "noted",
+      "purpose": "Synthetic example section purpose.",
+      "continuity": "Synthetic example continuity.",
+      "conditions": ["example condition"],
+      "limitations": [],
+      "claims": [
+        {
+          "statement": "Synthetic claim containing 1.23 units.",
+          "claim_type": "author_reported_result",
+          "support_status": "supported",
+          "conditions": ["example condition"],
+          "numeric_facts": [{"label": "example value", "value": "1.23", "unit": "unit", "estimate": false}],
+          "evidence": [{"block_id": "blk-EXTRACT", "quote": "verbatim short quote with 1.23"}]
+        }
+      ],
+      "evidence": [{"block_id": "blk-EXTRACT", "quote": "verbatim short quote"}]
+    },
+    "sec-EXTRACT-BACK": {"note_status": "excluded", "exclusion_reason": "Synthetic back matter."}
+  },
+  "knowledge_items": [
+    {
+      "type": "finding",
+      "statement": "Synthetic retrievable finding.",
+      "claim_type": "author_stated",
+      "support_status": "supported",
+      "section_id": "sec-EXTRACT",
+      "conditions": ["example condition"],
+      "searchable_terms": ["synthetic", "example"],
+      "evidence": [{"block_id": "blk-EXTRACT", "quote": "verbatim short quote"}]
+    }
+  ],
+  "uncertainty": ["Synthetic example only; not a real paper."],
+  "change_records": [{"step": "semantic_note_pass", "outcome": "synthetic example, do not treat as data"}]
+}

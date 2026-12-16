@@ -1,0 +1,42 @@
+{
+  "sources": [
+    {
+      "id": "paper-a",
+      "role": "literature",
+      "locator": "§2, Table 1",
+      "evidence": "One detector was evaluated in dry conditions."
+    },
+    {
+      "id": "paper-b",
+      "role": "literature",
+      "locator": "§3, Table 2",
+      "evidence": "Evaluation used dry conditions."
+    },
+    {
+      "id": "draft",
+      "role": "manuscript",
+      "locator": "§3, Figure 2",
+      "evidence": "Draft reports one humid-condition validation experiment."
+    }
+  ],
+  "claims": [
+    {
+      "id": "gap-1",
+      "kind": "gap",
+      "scope": "Two supplied detector papers",
+      "text": "Neither supplied paper reports a humid-condition evaluation.",
+      "source_ids": [
+        "paper-a",
+        "paper-b"
+      ]
+    },
+    {
+      "id": "contribution-1",
+      "kind": "contribution",
+      "text": "The manuscript reports a humid-condition validation experiment.",
+      "source_ids": [
+        "draft"
+      ]
+    }
+  ]
+}

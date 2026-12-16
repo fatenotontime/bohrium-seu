@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arena.local/structured-notes/v1.schema.json",
+  "title": "StructuredNotes/v1",
+  "description": "Reading 10 canonical intermediate layer. Produced by the reading-10 Skill and offered to Reading 15 as candidates. It never replaces the original paper as the final evidence source.",
+  "type": "object",
+  "required": ["schema", "schema_version", "case_id", "document_id", "mode", "source", "paper_card", "sections", "section_notes", "knowledge_items", "reconciliation", "uncertainty", "change_records"],
+  "additionalProperties": true,
+  "properties": {
+    "schema": {"const": "StructuredNotes/v1"},
+    "schema_version": {"type": "string"},
+    "case_id": {"type": "string", "minLength": 1},
+    "document_id": {"type": "string", "minLength": 1},
+    "generated_at": {"type": "string"},
+    "mode": {"enum": ["official", "chained"]},
+    "source": {"$ref": "#/$defs/source"},
+    "paper_card": {"$ref": "#/$defs/paperCard"},
+    "sections": {"type": "array", "items": {"$ref": "#/$defs/section"}},
+    "section_notes": {"type": "array", "items": {"$ref": "#/$defs/sectionNote"}},
+    "knowledge_items": {"type": "array", "items": {"$ref": "#/$defs/knowledgeItem"}},
+    "reconciliation": {"$ref": "#/$defs/reconciliation"},
+    "uncertainty": {"type": "array", "items": {"type": "string"}},
+    "change_records": {"type": "array", "items": {"type": "object"}},
+    "deterministic_summary": {"type": "object"},
+    "gate": {"type": "object"}
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": ["source_id", "input_kind", "path", "sha256"],
+      "properties": {
+        "source_id": {"type": "string"},
+        "input_kind": {"enum": ["pdf", "text", "jats", "unsupported"]},
+        "path": {"type": "string"},
+        "sha256": {"type": "string"},
+        "pages": {"type": ["integer", "null"]},
+        "title": {"type": "string"}
+      }
+    },
+    "evidenceLocator": {
+      "type": "object",
+      "required": ["source_id", "block_id", "quote"],
+      "properties": {
+        "source_id": {"type": "string"},
+        "page": {"type": ["integer", "null"]},
+        "block_id": {"type": "string"},
+        "quote": {"type": "string", "minLength": 8, "maxLength": 400},
+        "section_id": {"type": ["string", "null"]}
+      }
+    },
+    "fieldValue": {
+      "type": "object",
+      "required": ["value", "status", "evidence"],
+      "properties": {
+        "value": {},
+        "status": {"enum": ["reported", "partially_reported", "not_reported", "unable_to_verify", "not_applicable", "extraction_failed"]},
+        "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidenceLocator"}},
+        "note": {"type": "string"}
+      }
+    },
+    "paperCard": {
+      "type": "object",
+      "required": ["research_question", "data_materials", "methods_conditions", "findings", "conclusions", "author_stated_limitations", "design_bounds", "not_reported"],
+      "properties": {
+        "research_question": {"$ref": "#/$defs/fieldValue"},
+        "data_materials": {"$ref": "#/$defs/fieldValue"},
+        "methods_conditions": {"$ref": "#/$defs/fieldValue"},
+        "findings": {"$ref": "#/$defs/fieldValue"},
+        "conclusions": {"$ref": "#/$defs/fieldValue"},
+        "author_stated_limitations": {"$ref": "#/$defs/fieldValue"},
+        "design_bounds": {"$ref": "#/$defs/fieldValue"},
+        "not_reported": {"$ref": "#/$defs/fieldValue"}
+      }
+    },
+    "section": {
+      "type": "object",
+      "required": ["section_id", "title", "level", "order", "block_ids", "note_required"],
+      "properties": {
+        "section_id": {"type": "string"},
+        "title": {"type": "string"},
+        "title_verbatim": {"type": "string"},
+        "level": {"type": "integer"},
+        "order": {"type": "integer"},
+        "page_start": {"type": ["integer", "null"]},
+        "page_end": {"type": ["integer", "null"]},
+        "block_ids": {"type": "array", "items": {"type": "string"}},
+        "parent_id": {"type": ["string", "null"]},
+        "synthetic": {"type": "boolean"},
+        "note_required": {"type": "boolean"},
+        "note_status": {"enum": ["noted", "excluded", "pending", "unavailable"]},
+        "note_ids": {"type": "array", "items": {"type": "string"}},
+        "exclusion_reason": {"type": ["string", "null"]}
+      }
+    },
+    "numericFact": {
+      "type": "object",
+      "required": ["value", "estimate"],
+      "properties": {
+        "label": {"type": "string"},
+        "value": {"type": "string"},
+        "unit": {"type": "string"},
+        "estimate": {"type": "boolean"},
+        "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidenceLocator"}}
+      }
+    },
+    "claim": {
+      "type": "object",
+      "required": ["claim_id", "statement", "claim_type", "support_status", "evidence"],
+      "properties": {
+        "claim_id": {"type": "string"},
+        "statement": {"type": "string", "minLength": 8},
+        "claim_type": {"enum": ["author_stated", "author_reported_result", "literature_reported", "agent_synthesis", "agent_inference"]},
+        "support_status": {"enum": ["supported", "partially_supported", "conflicted", "not_reported", "unverifiable", "extraction_failed"]},
+        "conditions": {"type": "array", "items": {"type": "string"}},
+        "numeric_facts": {"type": "array", "items": {"$ref": "#/$defs/numericFact"}},
+        "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidenceLocator"}}
+      }
+    },
+    "sectionNote": {
+      "type": "object",
+      "required": ["note_id", "section_id", "section_path", "purpose", "atomic_claims", "evidence", "note_status"],
+      "properties": {
+        "note_id": {"type": "string"},
+        "section_id": {"type": "string"},
+        "section_path": {"type": "array", "items": {"type": "string"}},
+        "purpose": {"type": "string"},
+        "continuity": {"type": "string"},
+        "conditions": {"type": "array", "items": {"type": "string"}},
+        "limitations": {"type": "array", "items": {"type": "string"}},
+        "atomic_claims": {"type": "array", "items": {"$ref": "#/$defs/claim"}},
+        "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidenceLocator"}},
+        "note_status": {"enum": ["noted", "excluded", "pending", "unavailable"]},
+        "exclusion_reason": {"type": ["string", "null"]}
+      }
+    },
+    "knowledgeItem": {
+      "type": "object",
+      "required": ["item_id", "type", "statement", "claim_type", "support_status", "evidence"],
+      "properties": {
+        "item_id": {"type": "string"},
+        "type": {"enum": ["finding", "method", "condition", "limitation", "definition", "open_question"]},
+        "statement": {"type": "string", "minLength": 8},
+        "conditions": {"type": "array", "items": {"type": "string"}},
+        "claim_type": {"enum": ["author_stated", "author_reported_result", "literature_reported", "agent_synthesis", "agent_inference"]},
+        "support_status": {"enum": ["supported", "partially_supported", "conflicted", "not_reported", "unverifiable", "extraction_failed"]},
+        "section_id": {"type": ["string", "null"]},
+        "searchable_terms": {"type": "array", "items": {"type": "string"}},
+        "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidenceLocator"}}
+      }
+    },
+    "reconciliation": {
+      "type": "object",
+      "required": ["sections", "fields", "sources", "knowledge_items"],
+      "properties": {
+        "sections": {"type": "array", "items": {"type": "object"}},
+        "fields": {"type": "array", "items": {"type": "object"}},
+        "sources": {"type": "array", "items": {"type": "object"}},
+        "knowledge_items": {"type": "array", "items": {"type": "object"}}
+      }
+    }
+  }
+}
